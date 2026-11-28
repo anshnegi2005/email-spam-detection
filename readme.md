@@ -146,23 +146,12 @@ The objective of this project is to understand and implement Natural Language Pr
 
 It demonstrates the practical application of text vectorization, supervised learning, model evaluation, and deployment using Streamlit.
 
-## 🚀 Future Improvements
-
-- Improve text preprocessing techniques.
-- Experiment with additional classification algorithms.
-- Improve model performance using hyperparameter tuning.
-- Add prediction confidence scores.
-- Deploy the application online.
 
 ## 👨‍💻 Author
 
 **Ansh Singh Negi**
 
 BCA Graduate | Python | Machine Learning | NLP | Data Analysis
-
-## 🔗 GitHub Repository
-
-[Email Spam Detection - View Source Code](https://github.com/anshnegi2005/email-spam-detection)
 
 ---
 
