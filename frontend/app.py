@@ -3,8 +3,10 @@ import streamlit as st
 import joblib
 
 # Load model and vectorizer
-model = joblib.load("model.pkl")
-cv = joblib.load("cv.pkl")
+
+
+model = joblib.load("frontend/model.pkl")
+cv = joblib.load("frontend/cv.pkl")
 
 st.title("📧 Email Spam Detection")
 st.write("Check whether an email is Spam or Not Spam.")
