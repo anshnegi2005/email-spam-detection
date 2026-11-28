@@ -2,7 +2,7 @@
 import streamlit as st
 import joblib
 
-# Load model and vectorizer
+
 
 
 model = joblib.load("frontend/model.pkl")
